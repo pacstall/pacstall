@@ -153,6 +153,10 @@ Pull request titles should be structured like the commit messages, but the `Subj
 
 All pull requests should start as drafts, only mark them ready for review when you think they are.
 
+##### LLM (AI) contributions
+
+All pull requests that contain code written by large language models (AI "chatbots"), in whole or in part, ***must*** disclose such use. While these programs are incredibly useful tools for outlining, problem solving, and bug fixing, they still frequently make mistakes, introduce more than necessary, hallucinate nonexistent variables, and diverge from the codebase's formatting style. In any case, all code, whether human or machine written, will be reviewed by humans and should be adequately tested, but the standards used in the review process may differ depending on the origin of the code.
+
 ### Boilerplate
 
 #### Shebang
