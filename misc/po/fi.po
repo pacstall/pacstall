@@ -1,0 +1,947 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"Language: fi\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: none\n"
+
+#: pacstall:54 misc/scripts/checks.sh:95 misc/scripts/checks.sh:110
+msgid "'%s' must be an unsigned integer"
+msgstr ""
+
+#: pacstall:306 misc/scripts/build.sh:163 misc/scripts/build.sh:672
+#: misc/scripts/fetch-sources.sh:175 misc/scripts/fetch-sources.sh:791
+#: misc/scripts/fetch-sources.sh:821 misc/scripts/package-base.sh:173
+#: misc/scripts/package-base.sh:194
+msgid "Cleaning up"
+msgstr ""
+
+#: pacstall:400
+msgid "Suggested solution(s)"
+msgstr ""
+
+#: pacstall:434
+msgid "Packagelist not found"
+msgstr ""
+
+#: pacstall:435 pacstall:444
+msgid "Confirm that '%b' exists"
+msgstr ""
+
+#: pacstall:437
+msgid "Failed to download file, check your connection"
+msgstr ""
+
+#: pacstall:443
+msgid "The URL cannot be found"
+msgstr ""
+
+#: pacstall:451
+msgid "Failed with http code %s"
+msgstr ""
+
+#: pacstall:452
+msgid "Confirm that '%b' is accessible"
+msgstr ""
+
+#: pacstall:695 misc/scripts/package.sh:397 misc/scripts/package.sh:414
+#: misc/scripts/update.sh:47
+msgid "Could not enter into %s"
+msgstr ""
+
+#: pacstall:705
+msgid "Reading input from pipe"
+msgstr ""
+
+#: pacstall:772
+msgid "Only one command flag can be used at a time"
+msgstr ""
+
+#: pacstall:817
+msgid "Pacstall is already running another instance"
+msgstr ""
+
+#: pacstall:823
+msgid "The other instance has finished running, unlocking"
+msgstr ""
+
+#: pacstall:858
+msgid "Prompts are disabled"
+msgstr ""
+
+#: pacstall:865
+msgid "Package will be built and not installed"
+msgstr ""
+
+#: pacstall:944 pacstall:1017 pacstall:1079 pacstall:1120 pacstall:1139
+#: pacstall:1319 pacstall:1379 pacstall:1407 misc/scripts/query-info.sh:28
+msgid "You failed to specify a package"
+msgstr ""
+
+#: pacstall:949
+msgid "The installation of %s was interrupted, removing files"
+msgstr ""
+
+#: pacstall:986 misc/scripts/package-base.sh:139
+msgid "%s does not exist"
+msgstr ""
+
+#: pacstall:1024
+msgid "Payload not found"
+msgstr ""
+
+#: pacstall:1037 pacstall:1084 pacstall:1124 pacstall:1252 pacstall:1329
+#: pacstall:1366
+msgid "Could not connect to the internet"
+msgstr ""
+
+#: pacstall:1038 pacstall:1085 pacstall:1125 pacstall:1253 pacstall:1330
+#: pacstall:1367
+msgid "Confirm that the URLs '%b' or '%b' are accessible"
+msgstr ""
+
+#: pacstall:1054 pacstall:1344 misc/scripts/upgrade.sh:301
+msgid "Failed to download the %b pacscript"
+msgstr ""
+
+#: pacstall:1055 pacstall:1345
+msgid "Confirm that the package exists by running '%b'"
+msgstr ""
+
+#: pacstall:1055 pacstall:1345
+msgid "Check your internet connection"
+msgstr ""
+
+#: pacstall:1061 misc/scripts/package-base.sh:163
+#: misc/scripts/package-base.sh:187
+msgid "Failed to install %b"
+msgstr ""
+
+#: pacstall:1148
+msgid "Failed to remove %b"
+msgstr ""
+
+#: pacstall:1171
+msgid "You failed to specify a repo to add"
+msgstr ""
+
+#: pacstall:1172
+msgid "Add a repository in the following format:"
+msgstr ""
+
+#: pacstall:1172 pacstall:1195
+msgid ""
+"Consult the pacstall man page by running '%b', and searching for the term "
+"'%b'"
+msgstr ""
+
+#: pacstall:1194
+msgid "You failed to specify a repo to remove"
+msgstr ""
+
+#: pacstall:1195
+msgid "Remove a repository in the following format:"
+msgstr ""
+
+#: pacstall:1221
+msgid "%s is not a git repository"
+msgstr ""
+
+#: pacstall:1258
+msgid ""
+"The repository you are trying to upgrade to contains a version of pacstall "
+"that cannot be updated from %b"
+msgstr ""
+
+#: pacstall:1259
+msgid ""
+"Visit %s for more information on how to reinstall. Most packages will also "
+"need to be reinstalled"
+msgstr ""
+
+#: pacstall:1267
+msgid ""
+"Pacstall was installed from a %s, and cannot be updated with this command"
+msgstr ""
+
+#: pacstall:1268
+msgid "Install the latest %b from the %b repository"
+msgstr ""
+
+#: pacstall:1268
+msgid "Install the latest %b with the command '%b'"
+msgstr ""
+
+#: pacstall:1276 pacstall:1361
+msgid "Invalid argument '%s'"
+msgstr ""
+
+#: pacstall:1288
+msgid "Nothing installed yet"
+msgstr ""
+
+#: pacstall:1349
+msgid "%b pacscript is downloaded to %b"
+msgstr ""
+
+#: pacstall:1383 pacstall:1412 misc/scripts/query-info.sh:33
+msgid "Package is not installed"
+msgstr ""
+
+#: pacstall:1424
+msgid "'%b' is not a valid option, use '%b' or '%b'"
+msgstr ""
+
+#: pacstall:1447
+msgid "Keeping build files"
+msgstr ""
+
+#: pacstall:1452
+msgid "Skipping check() if present"
+msgstr ""
+
+#: pacstall:1457
+msgid "Downloading package entries quietly"
+msgstr ""
+
+#: pacstall:1462
+msgid "Building package without bwrap sandbox"
+msgstr ""
+
+#: pacstall:1463
+msgid "Be cautious, this exposes your system to potential harm"
+msgstr ""
+
+#: misc/scripts/add-repo.sh:29 misc/scripts/build.sh:41
+#: misc/scripts/search.sh:31 misc/scripts/upgrade.sh:47
+msgid "Could not find manage-repo.sh"
+msgstr ""
+
+#: misc/scripts/add-repo.sh:39 misc/scripts/add-repo.sh:47
+#: misc/scripts/add-repo.sh:55 misc/scripts/add-repo.sh:63
+#: misc/scripts/add-repo.sh:70
+msgid "Assuming that git branch is %b"
+msgstr ""
+
+#: misc/scripts/add-repo.sh:90
+msgid "Repository alias cannot be '%s'"
+msgstr ""
+
+#: misc/scripts/add-repo.sh:93
+msgid "Repository alias cannot be a hyperlink"
+msgstr ""
+
+#: misc/scripts/add-repo.sh:96
+msgid "Repository alias cannot start with '%s', '%s', or '%s'"
+msgstr ""
+
+#: misc/scripts/add-repo.sh:99
+msgid "The alias %b is already in use by %b"
+msgstr ""
+
+#: misc/scripts/add-repo.sh:104
+msgid "%b is already in the repo list, doing nothing"
+msgstr ""
+
+#: misc/scripts/add-repo.sh:107
+msgid "Do you want to add %b to the repo list?"
+msgstr ""
+
+#: misc/scripts/add-repo.sh:112
+msgid "If the URL is a private repo, edit %b"
+msgstr ""
+
+#: misc/scripts/add-repo.sh:113
+msgid "packagelist file not found"
+msgstr ""
+
+#: misc/scripts/add-repo.sh:142
+msgid "Do you want to remove %b from the repo list?"
+msgstr ""
+
+#: misc/scripts/add-repo.sh:154
+msgid "The repo list has been updated"
+msgstr ""
+
+#: misc/scripts/build.sh:29
+msgid "Could not find version-constraints"
+msgstr ""
+
+#: misc/scripts/build.sh:35 misc/scripts/upgrade.sh:41
+msgid "Could not find srcinfo.sh"
+msgstr ""
+
+#: misc/scripts/build.sh:95 misc/scripts/build.sh:100
+#: misc/scripts/fetch-sources.sh:743 misc/scripts/fetch-sources.sh:756
+#: misc/scripts/package.sh:233
+msgid "%b [required]"
+msgstr ""
+
+#: misc/scripts/build.sh:107 misc/scripts/fetch-sources.sh:750
+msgid "%b [remote]"
+msgstr ""
+
+#: misc/scripts/build.sh:109 misc/scripts/fetch-sources.sh:752
+#: misc/scripts/package.sh:228
+msgid "%b [installed]"
+msgstr ""
+
+#: misc/scripts/build.sh:156 misc/scripts/build.sh:176
+#: misc/scripts/fetch-sources.sh:780 misc/scripts/fetch-sources.sh:814
+msgid "%b does not exist in apt repositories"
+msgstr ""
+
+#: misc/scripts/build.sh:160 misc/scripts/build.sh:180
+#: misc/scripts/fetch-sources.sh:818
+msgid "%b version(s) cannot be satisfied"
+msgstr ""
+
+#: misc/scripts/build.sh:172
+msgid "Optional dependencies"
+msgstr ""
+
+#: misc/scripts/build.sh:207
+msgid "%b has exceeded the maximum number of optional dependencies. Skipping"
+msgstr ""
+
+#: misc/scripts/build.sh:217 misc/scripts/package-base.sh:150
+msgid "Selecting packages %b"
+msgstr ""
+
+#: misc/scripts/build.sh:236
+msgid "Checking apt dependencies"
+msgstr ""
+
+#: misc/scripts/build.sh:316 misc/scripts/build.sh:319
+msgid "Packing %s"
+msgstr ""
+
+#: misc/scripts/build.sh:324
+msgid "Compressing"
+msgstr ""
+
+#: misc/scripts/build.sh:349
+msgid "Packaging %b as %b"
+msgstr ""
+
+#: misc/scripts/build.sh:351 misc/scripts/package-base.sh:159
+msgid "Packaging %b"
+msgstr ""
+
+#: misc/scripts/build.sh:578
+msgid "Empty key... Skipping"
+msgstr ""
+
+#: misc/scripts/build.sh:584
+msgid "'%s' cannot contain empty path... Skipping"
+msgstr ""
+
+#: misc/scripts/build.sh:588 misc/scripts/build.sh:596
+msgid "'%s' cannot contain path starting with '/'... Skipping"
+msgstr ""
+
+#: misc/scripts/build.sh:591
+msgid "'%s' is inside the package... Skipping"
+msgstr ""
+
+#: misc/scripts/build.sh:669
+msgid "Failed to install %s deb"
+msgstr ""
+
+#: misc/scripts/build.sh:694
+msgid "Package built at %b"
+msgstr ""
+
+#: misc/scripts/build.sh:696 misc/scripts/package.sh:108
+msgid "Moving %b to %b"
+msgstr ""
+
+#: misc/scripts/build.sh:713
+msgid "Repacking %b"
+msgstr ""
+
+#: misc/scripts/bwrap.sh:127
+msgid "Running %s"
+msgstr ""
+
+#: misc/scripts/checks.sh:33 misc/scripts/checks.sh:127
+#: misc/scripts/checks.sh:175 misc/scripts/checks.sh:228
+#: misc/scripts/checks.sh:545
+msgid "Package does not contain '%s'"
+msgstr ""
+
+#: misc/scripts/checks.sh:38
+msgid "%s: '%s' must be at least two characters long"
+msgstr ""
+
+#: misc/scripts/checks.sh:43
+msgid "%s: '%s' must start with an alphanumeric character"
+msgstr ""
+
+#: misc/scripts/checks.sh:47
+msgid "%s: '%s' contains uppercase characters"
+msgstr ""
+
+#: misc/scripts/checks.sh:51
+msgid ""
+"%s: '%s' contains characters that are not lowercase, digits, minus, or "
+"periods"
+msgstr ""
+
+#: misc/scripts/checks.sh:61
+msgid "Deb package does not contain gives"
+msgstr ""
+
+#: misc/scripts/checks.sh:67
+msgid "'%s' must be at least two characters long"
+msgstr ""
+
+#: misc/scripts/checks.sh:72
+msgid "'%s' must start with an alphanumeric character"
+msgstr ""
+
+#: misc/scripts/checks.sh:76
+msgid "'%s' contains uppercase characters"
+msgstr ""
+
+#: misc/scripts/checks.sh:80
+msgid ""
+"'%s' contains characters that are not lowercase, digits, minus, or periods"
+msgstr ""
+
+#: misc/scripts/checks.sh:92 misc/scripts/checks.sh:107
+#: misc/scripts/checks.sh:614
+msgid "'%s' is empty"
+msgstr ""
+
+#: misc/scripts/checks.sh:123
+msgid ""
+"'%s' must contain only alphanumerics and the characters . + - ~ and should "
+"start with a digit"
+msgstr ""
+
+#: misc/scripts/checks.sh:144
+msgid ".deb files can only be provided as a singular '%s'"
+msgstr ""
+
+#: misc/scripts/checks.sh:237
+msgid "Package does not have a maintainer. Please be advised"
+msgstr ""
+
+#: misc/scripts/checks.sh:282 misc/scripts/checks.sh:325
+#: misc/scripts/checks.sh:368 misc/scripts/checks.sh:493
+#: misc/scripts/checks.sh:516 misc/scripts/checks.sh:550
+#: misc/scripts/checks.sh:587 misc/scripts/checks.sh:636
+msgid "'%s' index '%s' cannot be empty"
+msgstr ""
+
+#: misc/scripts/checks.sh:286 misc/scripts/checks.sh:290
+msgid "'%s' index '%s' is not formatted correctly"
+msgstr ""
+
+#: misc/scripts/checks.sh:373
+msgid "'%s' is already used as a field in pacstall"
+msgstr ""
+
+#: misc/scripts/checks.sh:376
+msgid "'%s' custom field cannot contain a space in field name"
+msgstr ""
+
+#: misc/scripts/checks.sh:379
+msgid "'%s' custom field cannot contain a number in field name"
+msgstr ""
+
+#: misc/scripts/checks.sh:382
+msgid ""
+"'%s' custom field must capitalize only the first letter of each word in "
+"field name"
+msgstr ""
+
+#: misc/scripts/checks.sh:385
+msgid "'%s' custom field cannot start or end with a hyphen"
+msgstr ""
+
+#: misc/scripts/checks.sh:410 misc/scripts/checks.sh:435
+#: misc/scripts/checks.sh:443
+msgid "Only one checksum method can be provided for hashes"
+msgstr ""
+
+#: misc/scripts/checks.sh:471 misc/scripts/checks.sh:601
+msgid "'%s' is improperly formatted"
+msgstr ""
+
+#: misc/scripts/checks.sh:486 misc/scripts/checks.sh:509
+msgid "'%s' and '%s' indices cannot both be provided"
+msgstr ""
+
+#: misc/scripts/checks.sh:501 misc/scripts/checks.sh:524
+msgid "'%s' index '%s' is improperly formatted"
+msgstr ""
+
+#: misc/scripts/checks.sh:561
+msgid "'%s' is not a valid architecture"
+msgstr ""
+
+#: misc/scripts/checks.sh:574
+msgid "cannot use both Debian and Arch style naming in '%s' array"
+msgstr ""
+
+#: misc/scripts/checks.sh:617
+msgid "'%s' must be either: '%s', '%s', '%s', '%s', or '%s'"
+msgstr ""
+
+#: misc/scripts/checks.sh:642
+msgid "'%s' is not a valid license"
+msgstr ""
+
+#: misc/scripts/checks.sh:656
+msgid "'%s' must be prefixed with a constraint (<=|>=|=|<|>)"
+msgstr ""
+
+#: misc/scripts/fetch-sources.sh:29
+msgid "Could not find build.sh"
+msgstr ""
+
+#: misc/scripts/fetch-sources.sh:190
+msgid "Hashes do not match (with method %s)"
+msgstr ""
+
+#: misc/scripts/fetch-sources.sh:191
+msgid "Got:      %b"
+msgstr ""
+
+#: misc/scripts/fetch-sources.sh:192
+msgid "Expected: %b"
+msgstr ""
+
+#: misc/scripts/fetch-sources.sh:201
+msgid "Failed to download package"
+msgstr ""
+
+#: misc/scripts/fetch-sources.sh:211
+msgid "Could not enter into the main directory %b"
+msgstr ""
+
+#: misc/scripts/fetch-sources.sh:224
+msgid "Cloning %b from branch %b"
+msgstr ""
+
+#: misc/scripts/fetch-sources.sh:227
+msgid "Cloning %b from tag %b"
+msgstr ""
+
+#: misc/scripts/fetch-sources.sh:232
+msgid "Cloning %b with no blobs"
+msgstr ""
+
+#: misc/scripts/fetch-sources.sh:235
+msgid "Cloning %b from %b"
+msgstr ""
+
+#: misc/scripts/fetch-sources.sh:243
+msgid "Could not enter into the cloned git repository"
+msgstr ""
+
+#: misc/scripts/fetch-sources.sh:247
+msgid "Fetching commit %b"
+msgstr ""
+
+#: misc/scripts/fetch-sources.sh:261
+msgid "Not cloning submodules for %b"
+msgstr ""
+
+#: misc/scripts/fetch-sources.sh:267
+msgid "Checking integrity of %b"
+msgstr ""
+
+#: misc/scripts/fetch-sources.sh:268
+msgid "Could not check integrity of cloned git repository"
+msgstr ""
+
+#: misc/scripts/fetch-sources.sh:273 misc/scripts/fetch-sources.sh:277
+msgid "Cloned git repository does not match upstream hash"
+msgstr ""
+
+#: misc/scripts/fetch-sources.sh:287
+msgid "Downloading %b"
+msgstr ""
+
+#: misc/scripts/fetch-sources.sh:295
+msgid "Checking hash %b[%b...%b]"
+msgstr ""
+
+#: misc/scripts/fetch-sources.sh:311
+msgid "Extracting %b"
+msgstr ""
+
+#: misc/scripts/fetch-sources.sh:354 misc/scripts/fetch-sources.sh:361
+#: misc/scripts/fetch-sources.sh:375 misc/scripts/fetch-sources.sh:382
+msgid "Running %s hook"
+msgstr ""
+
+#: misc/scripts/fetch-sources.sh:357 misc/scripts/fetch-sources.sh:364
+#: misc/scripts/fetch-sources.sh:378 misc/scripts/fetch-sources.sh:385
+msgid "Could not run %s hook successfully"
+msgstr ""
+
+#: misc/scripts/fetch-sources.sh:373 misc/scripts/package.sh:409
+msgid "Performing post install operations"
+msgstr ""
+
+#: misc/scripts/fetch-sources.sh:389 misc/scripts/package.sh:410
+msgid "Storing pacscript"
+msgstr ""
+
+#: misc/scripts/fetch-sources.sh:393
+msgid "Could not enter into %b"
+msgstr ""
+
+#: misc/scripts/fetch-sources.sh:400 misc/scripts/package.sh:424
+msgid "Done installing %b"
+msgstr ""
+
+#: misc/scripts/fetch-sources.sh:404
+msgid "Failed to install the package"
+msgstr ""
+
+#: misc/scripts/fetch-sources.sh:413
+msgid "Copying local archive %b"
+msgstr ""
+
+#: misc/scripts/fetch-sources.sh:620 misc/scripts/fetch-sources.sh:673
+#: misc/scripts/fetch-sources.sh:684 misc/scripts/fetch-sources.sh:694
+#: misc/scripts/fetch-sources.sh:728
+msgid "This Pacscript does not work on %b"
+msgstr ""
+
+#: misc/scripts/fetch-sources.sh:671 misc/scripts/fetch-sources.sh:682
+#: misc/scripts/fetch-sources.sh:692
+msgid "This Pacscript does not work on %b: %b"
+msgstr ""
+
+#: misc/scripts/fetch-sources.sh:716
+msgid "This package is for %b, which is a foreign architecture"
+msgstr ""
+
+#: misc/scripts/fetch-sources.sh:765
+msgid "Checking build dependencies"
+msgstr ""
+
+#: misc/scripts/fetch-sources.sh:785
+msgid "%b versions cannot be satisfied"
+msgstr ""
+
+#: misc/scripts/fetch-sources.sh:787
+msgid "%b version cannot be satisfied"
+msgstr ""
+
+#: misc/scripts/fetch-sources.sh:799
+msgid "Checking check dependencies"
+msgstr ""
+
+#: misc/scripts/fetch-sources.sh:840
+msgid "Creating build dependency/conflicts dummy package"
+msgstr ""
+
+#: misc/scripts/fetch-sources.sh:855
+msgid "Failed to install build or check dependencies"
+msgstr ""
+
+#: misc/scripts/fetch-sources.sh:953
+msgid "Kernel version constraint for this Pacscript not satisfied: %b"
+msgstr ""
+
+#: misc/scripts/get-pacscript.sh:33
+msgid "Run '%b'"
+msgstr ""
+
+#: misc/scripts/get-pacscript.sh:38 misc/scripts/upgrade.sh:282
+msgid "Could not enter %s"
+msgstr ""
+
+#: misc/scripts/get-pacscript.sh:49 misc/scripts/get-pacscript.sh:57
+msgid "Could not download %s"
+msgstr ""
+
+#: misc/scripts/manage-repo.sh:169
+msgid "'%s' valid types are: '%s', '%s'"
+msgstr ""
+
+#: misc/scripts/manage-repo.sh:185
+msgid "'%s' valid types are: '%s', '%s', '%s'"
+msgstr ""
+
+#: misc/scripts/package-base.sh:29
+msgid "Could not find checks.sh"
+msgstr ""
+
+#: misc/scripts/package-base.sh:35 misc/scripts/upgrade.sh:35
+msgid "Could not find fetch-sources.sh"
+msgstr ""
+
+#: misc/scripts/package-base.sh:42
+msgid "Interrupted, cleaning up"
+msgstr ""
+
+#: misc/scripts/package-base.sh:103
+msgid "Found pkgbase: %b"
+msgstr ""
+
+#: misc/scripts/package-base.sh:129
+msgid "%b has exceeded the maximum number of packages to build. Skipping"
+msgstr ""
+
+#: misc/scripts/package-base.sh:209
+msgid "%b is not an integer. Falling back to 1"
+msgstr ""
+
+#: misc/scripts/package-base.sh:218
+msgid "(%b) Do you want to view/edit the pacscript?"
+msgstr ""
+
+#: misc/scripts/package-base.sh:231
+msgid "Editor not found, falling back to '%s'"
+msgstr ""
+
+#: misc/scripts/package-base.sh:236
+msgid "Sourcing pacscript"
+msgstr ""
+
+#: misc/scripts/package-base.sh:265
+msgid "Could not source pacscript"
+msgstr ""
+
+#: misc/scripts/package.sh:28
+msgid "This package will connect to the internet during its build process."
+msgstr ""
+
+#: misc/scripts/package.sh:56
+msgid ""
+"The package %b is masking %b. By installing the masked package, you may "
+"cause damage to your operating system"
+msgstr ""
+
+#: misc/scripts/package.sh:59
+msgid ""
+"Somehow, '%s' found masked packages that match the package you want to "
+"install, but '%s' could not find it. Report this upstream"
+msgstr ""
+
+#: misc/scripts/package.sh:105
+msgid "Failed to download '%s'"
+msgstr ""
+
+#: misc/scripts/package.sh:116
+msgid ""
+"This package has '%s', meaning once this is installed, it should be assumed "
+"to be unremovable. Do you want to continue?"
+msgstr ""
+
+#: misc/scripts/package.sh:135
+msgid "Reinstalling '%s'"
+msgstr ""
+
+#: misc/scripts/package.sh:146
+msgid "This script replaces %s. Do you want to proceed?"
+msgstr ""
+
+#: misc/scripts/package.sh:162
+msgid "%b conflicts with %s, which is currently installed by apt"
+msgstr ""
+
+#: misc/scripts/package.sh:163 misc/scripts/package.sh:185
+msgid "Remove the apt package by running '%b'"
+msgstr ""
+
+#: misc/scripts/package.sh:170
+msgid "%b conflicts with %s, which is currently installed by pacstall"
+msgstr ""
+
+#: misc/scripts/package.sh:171 misc/scripts/package.sh:192
+msgid "Remove the pacstall package by running '%b'"
+msgstr ""
+
+#: misc/scripts/package.sh:184
+msgid "%b breaks %s, which is currently installed by apt"
+msgstr ""
+
+#: misc/scripts/package.sh:191
+msgid "%b breaks %s, which is currently installed by pacstall"
+msgstr ""
+
+#: misc/scripts/package.sh:202
+msgid "Checking pacstall dependencies"
+msgstr ""
+
+#: misc/scripts/package.sh:221
+msgid "%b [update]"
+msgstr ""
+
+#: misc/scripts/package.sh:223 misc/scripts/package.sh:234
+msgid "Failed to install dependency (%s from %s)"
+msgstr ""
+
+#: misc/scripts/package.sh:248
+msgid "%s is associated with multiple source entries"
+msgstr ""
+
+#: misc/scripts/package.sh:282
+msgid "Retrieving packages"
+msgstr ""
+
+#: misc/scripts/package.sh:384
+msgid "Running functions"
+msgstr ""
+
+#: misc/scripts/package.sh:389
+msgid "Could not %s %s properly"
+msgstr ""
+
+#: misc/scripts/quality-assurance.sh:49
+msgid "%b is not a valid provider!"
+msgstr ""
+
+#: misc/scripts/quality-assurance.sh:50
+msgid "available providers are: '%s'"
+msgstr ""
+
+#: misc/scripts/quality-assurance.sh:59
+msgid "Returning %b backup"
+msgstr ""
+
+#: misc/scripts/quality-assurance.sh:68
+msgid "'%s' and '%s' cannot be empty!"
+msgstr ""
+
+#: misc/scripts/quality-assurance.sh:69
+msgid "use the syntax: %b"
+msgstr ""
+
+#: misc/scripts/quality-assurance.sh:74
+msgid "Backing up %b"
+msgstr ""
+
+#: misc/scripts/quality-assurance.sh:77
+msgid "Installing %b"
+msgstr ""
+
+#: misc/scripts/query-info.sh:99
+msgid "Key '%s' does not exist"
+msgstr ""
+
+#: misc/scripts/remove.sh:29 misc/scripts/remove.sh:34
+msgid "%s is not installed"
+msgstr ""
+
+#: misc/scripts/search.sh:256 misc/scripts/search.sh:258
+#: misc/scripts/search.sh:290
+msgid "There is no package with the name %b in the repo %b"
+msgstr ""
+
+#: misc/scripts/search.sh:306
+msgid "%b is not on your repo list or does not exist"
+msgstr ""
+
+#: misc/scripts/search.sh:361 misc/scripts/search.sh:444
+#: misc/scripts/search.sh:475
+msgid "There is no package with the name %b"
+msgstr ""
+
+#: misc/scripts/search.sh:379
+msgid "Add %s to the local repo absolute path on %b"
+msgstr ""
+
+#: misc/scripts/search.sh:383
+msgid "Replace '~' with the full home path on %b"
+msgstr ""
+
+#: misc/scripts/search.sh:389
+msgid "Pacstall repo line improperly formatted: %b"
+msgstr ""
+
+#: misc/scripts/search.sh:390 misc/scripts/search.sh:395
+msgid "You can remove or fix the URL by editing %b"
+msgstr ""
+
+#: misc/scripts/search.sh:394
+msgid "Cannot connect to Pacstall repo: %b"
+msgstr ""
+
+#: misc/scripts/search.sh:505
+msgid "%bDo you want to %s %b from the official repo?"
+msgstr ""
+
+#: misc/scripts/search.sh:523
+msgid "%bDo you want to %s %b from the repo %b?"
+msgstr ""
+
+#: misc/scripts/update.sh:73
+msgid "Invalid URL"
+msgstr ""
+
+#: misc/scripts/update.sh:74
+msgid "Confirm that '%b' is valid"
+msgstr ""
+
+#: misc/scripts/update.sh:79
+msgid "Fetching translation list"
+msgstr ""
+
+#: misc/scripts/update.sh:82
+msgid "Updating directories"
+msgstr ""
+
+#: misc/scripts/update.sh:90
+msgid "Checking dependencies"
+msgstr ""
+
+#: misc/scripts/update.sh:118
+msgid "Pulling scripts from GitHub"
+msgstr ""
+
+#: misc/scripts/update.sh:142
+msgid "Rebuilding translations"
+msgstr ""
+
+#: misc/scripts/update.sh:147
+msgid "Rebuilding manpages"
+msgstr ""
+
+#: misc/scripts/update.sh:151
+msgid "Making scripts executable"
+msgstr ""
+
+#: misc/scripts/upgrade.sh:29
+msgid "Could not load dep-tree.sh"
+msgstr ""
+
+#: misc/scripts/upgrade.sh:107
+msgid "Checking for updates"
+msgstr ""
+
+#: misc/scripts/upgrade.sh:112 misc/scripts/upgrade.sh:259
+msgid "Nothing to upgrade"
+msgstr ""
+
+#: misc/scripts/upgrade.sh:115
+msgid "Building dependency tree"
+msgstr ""
+
+#: misc/scripts/upgrade.sh:126
+msgid "Checking versions"
+msgstr ""
+
+#: misc/scripts/upgrade.sh:199
+msgid "Package %b is not on %b anymore"
+msgstr ""
+
+#: misc/scripts/upgrade.sh:262
+msgid "Packages can be upgraded"
+msgstr ""
+
+#: misc/scripts/upgrade.sh:287
+msgid "Do you want to upgrade %b?"
+msgstr ""
